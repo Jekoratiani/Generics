@@ -1,0 +1,14 @@
+C:\Users\jekor\source\repos\Generics\Generics\bin\Debug\net8.0\Generics.exe
+C:\Users\jekor\source\repos\Generics\Generics\bin\Debug\net8.0\Generics.deps.json
+C:\Users\jekor\source\repos\Generics\Generics\bin\Debug\net8.0\Generics.runtimeconfig.json
+C:\Users\jekor\source\repos\Generics\Generics\bin\Debug\net8.0\Generics.dll
+C:\Users\jekor\source\repos\Generics\Generics\bin\Debug\net8.0\Generics.pdb
+C:\Users\jekor\source\repos\Generics\Generics\obj\Debug\net8.0\Generics.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\jekor\source\repos\Generics\Generics\obj\Debug\net8.0\Generics.AssemblyInfoInputs.cache
+C:\Users\jekor\source\repos\Generics\Generics\obj\Debug\net8.0\Generics.AssemblyInfo.cs
+C:\Users\jekor\source\repos\Generics\Generics\obj\Debug\net8.0\Generics.csproj.CoreCompileInputs.cache
+C:\Users\jekor\source\repos\Generics\Generics\obj\Debug\net8.0\Generics.dll
+C:\Users\jekor\source\repos\Generics\Generics\obj\Debug\net8.0\refint\Generics.dll
+C:\Users\jekor\source\repos\Generics\Generics\obj\Debug\net8.0\Generics.pdb
+C:\Users\jekor\source\repos\Generics\Generics\obj\Debug\net8.0\Generics.genruntimeconfig.cache
+C:\Users\jekor\source\repos\Generics\Generics\obj\Debug\net8.0\ref\Generics.dll
